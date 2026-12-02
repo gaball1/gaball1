@@ -1,69 +1,52 @@
-<body>
-  <center>
-<h1 align="center">  𝓦𝓮𝓵𝓬𝓸𝓶𝓮 𝓽𝓸 𝓶𝔂 𝓟𝓻𝓸𝓯𝓲𝓵𝓮  </h1>
-  </center>
-</body>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,100:4da3ff&height=190&section=header&text=Abdelrahman%20Gaball&fontSize=46&fontColor=07090d&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20ERP%20%C2%B7%20POS%20%C2%B7%20Flutter&descSize=18&descAlignY=60" width="100%" alt="Abdelrahman Gaball banner"/>
+
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00FF88&center=true&vCenter=true&width=560&lines=Software+Engineer;I+build+ERP+%26+POS+systems;Flutter+%2B+Next.js+%2B+NestJS;Shipping+things+that+run+while+you+sleep"></a>
+
 <br>
-<h2>
-  👋
-    HI, I'm Abdelrahman Gaball
-  <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
 
-</h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+<img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230" alt="coding">
 
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
+</div>
+
+## 👋 About
+
+- 🎓 Computer Science graduate, Assiut University (2025)
+- 🏗️ Built a full construction-management ERP on my own, about 31 pages, Arabic RTL
+- 🛒 Retail systems with POS, invoices and online storefronts; a learning platform with exams and parent tracking
+- 💬 Ask me about Flutter, Dart, Next.js, NestJS, PostgreSQL and C++
+
+## 🚀 Portfolio
+
+**[gaball1.github.io/Portfolio](https://gaball1.github.io/Portfolio/)**
+
+## 🛠 Tech stack
+
+![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 📊 Stats
+
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20Engineer;&color=00FF00&vCenter=true&size=22"></a>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gaball1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07090d&title_color=00ff88&icon_color=4da3ff"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaball1&layout=compact&theme=tokyonight&hide_border=true&bg_color=07090d&title_color=00ff88"/>
 </p>
 
+## 🤝 Connect
 
+<a href="https://www.linkedin.com/in/abdelrahman-gaball/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://t.me/Abdelrahman_gaball"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="https://www.facebook.com/abdelrahman.gabal.16/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 
-
-### <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50"> A little more about me...  
-
-- 🏢 I'm a Senior Computer Science At Assiut University
-- 👨‍💻 As a CS student, I'm constantly learning and exploring new technologies to improve my skills.
-- 💬 Ask me about my experience with Flutter, Dart, and C++
-
-
-
-### Connect with Me :
-
-<a href="https://www.linkedin.com/in/abdelrahman-gaball/" target="_blank"><img src="https://img.shields.io/badge/-Abdelrahman%20Gaball-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="https://t.me/Abdelrahman_gaball" target="_blank"><img src="https://img.shields.io/badge/-Abdelrahman%20Gaball-0077B5?style=for-the-badge&logo=Telegram&logoColor=white"/></a>
-
-<a href="https://www.facebook.com/abdelrahman.gabal.16/" target="_blank"><img src="https://img.shields.io/badge/-Abdelrahman%20Gaball-0077B5?style=for-the-badge&logo=Facebook&logoColor=white"/></a>
-
-
-
-
-### 🛠 &nbsp;Tech Stack
-![Flutter](https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=Flutter)&nbsp;
-![Dart](https://img.shields.io/badge/-Dart-05122A?style=flat&logo=Dart&logoColor=563D7C)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Linux](https://img.shields.io/badge/-Linux-05122A?style=flat&logo=Linux)
-![Algorithms](https://img.shields.io/badge/-Algorithms-05122A?style=flat&logo=Algorithms&logoColor=339933)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![MySql](https://img.shields.io/badge/-MySql-05122A?style=flat&logo=MySql)&nbsp;
-![OOP](https://img.shields.io/badge/-OOP-05122A?style=flat&logo=OOP)&nbsp;
-![Database](https://img.shields.io/badge/-Database-05122A?style=flat&logo=Database)&nbsp;
-![MVC](https://img.shields.io/badge/-MVC%20-05122A?style=flat&logo=MVC)&nbsp;
-
-
-
-
-
-
-
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
-
----
-
-
-
-
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:4da3ff,100:00ff88&height=90&section=footer" width="100%"/></div>
