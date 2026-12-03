@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="320" viewBox="0 0 620 320" font-family="Segoe UI,Arial,sans-serif">
+<rect width="620" height="320" rx="16" fill="#07090d" stroke="#1b232e"/>
+<text x="30" y="40" fill="#00ff88" font-size="20" font-weight="700">GitHub at a glance</text>
+<g font-size="12" fill="#8b98a8"><text x="30" y="75">Public repos</text><text x="230" y="75">Stars</text><text x="400" y="75">Main languages</text></g>
+<g font-size="34" font-weight="800" fill="#e8edf3"><text x="30" y="112">24</text><text x="230" y="112">4</text></g>
+<text x="400" y="100" fill="#4da3ff" font-size="15">JavaScript, C#, Dart</text>
+<line x1="30" y1="130" x2="590" y2="130" stroke="#1b232e"/>
+<text x="30" y="162" fill="#c9d1d9" font-size="13">JavaScript</text><rect x="150" y="150" width="380" height="14" rx="7" fill="#f1e05a"/><text x="540" y="162" fill="#8b98a8" font-size="12">5</text><text x="30" y="190" fill="#c9d1d9" font-size="13">C#</text><rect x="150" y="178" width="380" height="14" rx="7" fill="#4da3ff"/><text x="540" y="190" fill="#8b98a8" font-size="12">5</text><text x="30" y="218" fill="#c9d1d9" font-size="13">Dart</text><rect x="150" y="206" width="228" height="14" rx="7" fill="#00b4ab"/><text x="388" y="218" fill="#8b98a8" font-size="12">3</text><text x="30" y="246" fill="#c9d1d9" font-size="13">C++</text><rect x="150" y="234" width="228" height="14" rx="7" fill="#f34b7d"/><text x="388" y="246" fill="#8b98a8" font-size="12">3</text><text x="30" y="274" fill="#c9d1d9" font-size="13">HTML</text><rect x="150" y="262" width="152" height="14" rx="7" fill="#e34c26"/><text x="312" y="274" fill="#8b98a8" font-size="12">2</text>
+</svg>
