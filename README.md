@@ -10,18 +10,18 @@
 
 </div>
 
-## 👋 About
+## About
 
-- 🎓 Computer Science graduate, Assiut University (2025)
-- 🏗️ Built a full construction-management ERP on my own, about 31 pages, Arabic RTL
-- 🛒 Retail systems with POS, invoices and online storefronts; a learning platform with exams and parent tracking
-- 💬 Ask me about Flutter, Dart, Next.js, NestJS, PostgreSQL and C++
+- Computer Science graduate, Assiut University (2025)
+- Built a full construction-management ERP on my own, about 31 pages, Arabic RTL
+- Retail systems with POS, invoices and online storefronts; a learning platform with exams and parent tracking
+- Ask me about Flutter, Dart, Next.js, NestJS, PostgreSQL and C++
 
-## 🚀 Portfolio
+## Portfolio
 
 **[gaball1.github.io/Portfolio](https://gaball1.github.io/Portfolio/)**
 
-## 🛠 Tech stack
+## Tech stack
 
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
@@ -36,14 +36,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## 📊 Stats
+## Stats
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gaball1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07090d&title_color=00ff88&icon_color=4da3ff"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaball1&layout=compact&theme=tokyonight&hide_border=true&bg_color=07090d&title_color=00ff88"/>
-</p>
+<p align="center"><img src="stats.svg" width="560" alt="GitHub stats"/></p>
 
-## 🤝 Connect
+## Connect
 
 <a href="https://www.linkedin.com/in/abdelrahman-gaball/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://t.me/Abdelrahman_gaball"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
